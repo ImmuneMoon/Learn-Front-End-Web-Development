@@ -12,16 +12,13 @@
 ## 📖 Overview
 **Learn Front-End Web Development** is a learning path for the part of the web that runs in the browser: what people see, click and read. It follows one order: HTML, then CSS, then a CSS framework once plain CSS feels comfortable, then JavaScript, then the tools and frameworks built on top of it (Node.js, Vite, TypeScript, React, Next.js, Vue and Angular).
 
-For each step, you'll find what it is, when to learn it, and where to learn it, with official links and current version facts. It also covers what beginner notes often skip: accessibility, responsive design, browser developer tools, and web performance. It finishes with design resources and places to find projects.
-
-It started as a set of community notes written in 2022 and 2023. The advice still holds, and everything that has changed since (React Server Components, Tailwind CSS v4, TypeScript 7, how React apps handle state) has been updated and checked against official sources in November 2026.
+For each step, you'll find what it is, when to learn it, and where to learn it, with official links and current version facts. It also covers what beginners often skip: accessibility, responsive design, browser developer tools, and web performance. It finishes with design resources and places to find projects.
 
 ## ⚠️ Important Notes
-* **Versions move fast.** Every version number here was checked in November 2026. Before you install anything, check the project's own site, and prefer its docs over older videos and blog posts.
+* **Versions move fast.** Version numbers here are current as of November 2026. Before you install anything, check the project's own site, and prefer its docs over older videos and blog posts.
 * **Older tutorials still work for the basics, but not always for setup.** HTML, CSS and JavaScript fundamentals age well. Setup steps for Tailwind CSS, React and Next.js have changed a lot since 2023, so follow the current official docs for those.
 * **Don't take on too much at once.** Learn one thing to a basic level, build something with it, then move on.
 * **Keep your frameworks updated.** React Server Components had a critical security flaw in December 2025 that was fixed in patched releases (Section 11). Updating your dependencies is part of the job.
-* **Some links need a login.** The X (Twitter) thread in Section 4 may ask you to sign in, so a no-login copy is linked too.
 
 ## 🚀 How to Use
 Download the PDF above, or read on below. If you're brand new, read Sections 1 and 2, then work through Sections 3 to 9 in order. Sections 10 and 11 are for when you've started React. Dip into Sections 12 to 16 at any point; they apply from your very first page.
@@ -45,8 +42,6 @@ And these tool guides:
 ---
 
 <!-- guide:start -->
-
-*Versions, links and facts were checked in November 2026. They change, so confirm them on each project's site.*
 
 ## Contents
 
@@ -97,13 +92,13 @@ The back end is the part that runs on a server: databases, accounts, payments. T
 | 6 | **TypeScript** | You can add types to your own JavaScript |
 | 7 | **One framework** (React, then Next.js, or Vue or Angular) | You've built a few small apps with it |
 
-The original notes called HTML and CSS "the bare minimum to begin job hunting". They're still where you start. For front-end roles in 2026, plan on JavaScript, Git and one framework too: [roadmap.sh's front-end roadmap](https://roadmap.sh/frontend) lists HTML, CSS and JavaScript first, followed by accessibility, Git, responsive design, frameworks, performance and TypeScript.
+HTML and CSS are where you start. For front-end roles in 2026, plan on JavaScript, Git and one framework too: [roadmap.sh's front-end roadmap](https://roadmap.sh/frontend) lists HTML, CSS and JavaScript first, followed by accessibility, Git, responsive design, frameworks, performance and TypeScript.
 
 ---
 
 ## 2. The Five Steps
 
-These come straight from the original notes, and they apply to every language and tool in this guide:
+These apply to every language and tool in this guide:
 
 1. **Learn a language to a basic proficiency.**
 2. **Build basic applications and projects** with it.
@@ -111,7 +106,7 @@ These come straight from the original notes, and they apply to every language an
 4. **Build more complex projects** that use frameworks and more than one language. By now you should be familiar with Git and GitHub, and keep each project in its own repository.
 5. **Create a portfolio website** that shows your work, and pursue your career.
 
-Two pieces of advice from the notes are worth repeating:
+Two pieces of advice apply everywhere:
 
 * **You can learn in any order,** but don't take on too many things at once.
 * **Build, don't just watch.** Each step ends in a project, not a finished video.
@@ -183,7 +178,7 @@ The `viewport` line tells phones not to shrink the page to a tiny desktop view. 
 * [MDN: CSS styling basics](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Styling_basics) and [MDN: CSS layout](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/CSS_layout).
 * [web.dev: Learn CSS](https://web.dev/learn/css).
 * [Kevin Powell on YouTube](https://www.youtube.com/@KevinPowell), whose channel focuses on CSS.
-* **Pratham's thread, "18 threads covering a wide range of topics in CSS, JavaScript, and React"** (September 2022). It links to his threads on CSS positioning, z-index, Flexbox, Grid, media queries, responsive sites and animations, plus JavaScript and React basics. The [original is on X](https://x.com/Prathkum/status/1575538923060723713), which may ask you to log in, so there's also a [no-login copy on Thread Reader App](https://threadreaderapp.com/thread/1575538923060723713). It's from 2022, so treat its React posts as background and check setup steps against react.dev.
+* **Pratham's thread, "18 threads covering a wide range of topics in CSS, JavaScript, and React"** (September 2022). It links to his threads on CSS positioning, z-index, Flexbox, Grid, media queries, responsive sites and animations, plus JavaScript and React basics. Read it [on X](https://x.com/Prathkum/status/1575538923060723713) or on [Thread Reader App](https://threadreaderapp.com/thread/1575538923060723713). It's from 2022, so treat its React posts as background and check setup steps against react.dev.
 
 ---
 
@@ -314,7 +309,7 @@ total([{ name: 'Mug', price: '12' }]); // Error: '12' is a string, not a number
 
 Browsers don't run TypeScript directly. Your tools (Vite, Next.js, Angular) turn it into JavaScript.
 
-**Why it's now standard for front-end work:** These are checked facts, not survey guesses.
+**Why it's now standard for front-end work:**
 * **It's the most-used language on GitHub.** GitHub's Octoverse 2025 report says TypeScript overtook both Python and JavaScript by monthly contributors in August 2025. GitHub also notes that nearly every major front-end framework now sets up new projects with TypeScript by default.
 * **The tools default to it.** `create-next-app`'s recommended defaults turn TypeScript on. Angular's own docs expect you to know TypeScript. Vite offers a `-ts` version of every template. Bootstrap 6's source has moved to TypeScript.
 * **It's much faster now.** **TypeScript 7.0** (July 8, 2026) is a native rewrite in Go. Microsoft reports full builds typically 8 to 12 times faster than TypeScript 6. It also turns on `strict` checking by default. TypeScript 7.1 is in beta. A few editor integrations for Vue, Svelte, Astro and Angular templates were still catching up with 7.0 at launch, so if your editor misbehaves, check your framework's notes.
@@ -327,7 +322,7 @@ Browsers don't run TypeScript directly. Your tools (Vite, Next.js, Angular) turn
 
 ## 9. React, Next.js, Vue and Angular
 
-**When to learn them:** Only once you're proficient in vanilla JavaScript, as the original notes said. **Pick one and stick with it** for a few projects. The ideas (components, props, state) carry over to the others.
+**When to learn them:** Only once you're proficient in vanilla JavaScript. **Pick one and stick with it** for a few projects. The ideas (components, props, state) carry over to the others.
 
 **Which one first?** If you don't have a reason to pick another, React is a sensible default. It's what [MDN's frameworks module](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries) teaches, and Next.js builds on it. If a job or team you're aiming for uses Vue or Angular, learn that instead.
 
@@ -372,7 +367,7 @@ Browsers don't run TypeScript directly. Your tools (Vite, Next.js, Angular) turn
 
 "State" is any data that changes while your app runs: what's typed in a form, which tab is open, the signed-in user, a list loaded from a server.
 
-The original notes listed **Redux** next to React, because in 2022 many teams added it by default. That's changed. Today, most apps start with what React has built in and add a library only for a specific problem.
+In 2022, many teams added **Redux** to every React app by default. That's changed. Today, most apps start with what React has built in and add a library only for a specific problem.
 
 | What you're storing | Use | Example |
 |---|---|---|
@@ -621,7 +616,7 @@ You don't need to be a designer, but a few good tools make your projects look fa
 
 ### Fonts
 * **[Google Fonts](https://fonts.google.com/):** a large library of free fonts. Google's FAQ says they're all open source and can be used commercially. Each font's license (usually the SIL Open Font License) sets the exact terms.
-* **[Modern Font Stacks](https://modernfontstacks.com/):** ready-to-copy CSS `font-family` stacks that use fonts already installed on every modern operating system, grouped by style (System UI, Humanist, Geometric Humanist, Monospace Code and more). Nothing to download, so text appears instantly. It's free (CC0), made by Dan Klammer. It replaces cssfontstack.com from the original notes, which no longer loads.
+* **[Modern Font Stacks](https://modernfontstacks.com/):** ready-to-copy CSS `font-family` stacks that use fonts already installed on every modern operating system, grouped by style (System UI, Humanist, Geometric Humanist, Monospace Code and more). Nothing to download, so text appears instantly. It's free (CC0), made by Dan Klammer.
 
 ### Icons
 * **[Icônes](https://icones.js.org/):** search a huge collection of open-source icon sets in one place and copy or download what you need. It's powered by Iconify, and made by Anthony Fu.
@@ -629,7 +624,7 @@ You don't need to be a designer, but a few good tools make your projects look fa
 
 ### Color
 * Kevin Powell's short, [Create a nice color scheme for your website the easy way](https://youtube.com/shorts/7PRSqUwAuis), skips color theory altogether: use black, white and grays, plus **one accent color** for the things that should stand out. It's easier to get right than a palette from a color wheel, and he points out that many polished designs work this way.
-* If you want more than one color, the original notes also suggest **[ColorSpace (mycolor.space)](https://mycolor.space/)**: enter one color, and it generates matching palettes and gradients.
+* If you want more than one color, try **[ColorSpace (mycolor.space)](https://mycolor.space/)**: enter one color, and it generates matching palettes and gradients.
 * Whatever palette you choose, check that text meets the contrast ratios in Section 12. Chrome DevTools' color picker shows the contrast ratio when you inspect a text color.
 
 ### Mockups and design tools
@@ -655,10 +650,10 @@ His verdict on the export: clean, readable HTML and CSS, with responsive `srcset
 Projects are steps 2 and 4 of the five steps, and they're what a portfolio is made of.
 
 ### Where to find project ideas
-* **[roadmap.sh front-end projects](https://roadmap.sh/frontend/projects):** free project briefs sorted by difficulty, starting with a single-page CV, a basic HTML website and a personal portfolio. The [front-end roadmap](https://roadmap.sh/frontend) shows what to learn next. (These replace the PDF roadmap from the original notes, which has expired.)
+* **[roadmap.sh front-end projects](https://roadmap.sh/frontend/projects):** free project briefs sorted by difficulty, starting with a single-page CV, a basic HTML website and a personal portfolio. The [front-end roadmap](https://roadmap.sh/frontend) shows what to learn next.
 * **[Frontend Mentor](https://www.frontendmentor.io/challenges):** build real projects from professional designs, with a community that reviews your code. Many challenges are free. The Pro plan adds Figma design files, premium challenges and more AI code reviews.
 * **[The Odin Project](https://www.theodinproject.com/paths/foundations/courses/foundations):** each section ends in a project, from a recipe site to a calculator.
-* **Coder Coder's short,** [Free website project ideas for your portfolio](https://www.youtube.com/watch?v=YO8irkHwZ84) (2021), names three sources: Frontend Mentor's free and paid challenges (and its community), [Codementor's project ideas](https://www.codementor.io/projects) for websites and mobile apps, which are still listed by difficulty, and building your own clone of a popular app such as Netflix, Trello or Instagram.
+* **Coder Coder's short,** [Free website project ideas for your portfolio](https://www.youtube.com/watch?v=YO8irkHwZ84) (2021), names three sources: Frontend Mentor's free and paid challenges (and its community), [Codementor's project ideas](https://www.codementor.io/projects) for websites and mobile apps, listed by difficulty, and building your own clone of a popular app such as Netflix, Trello or Instagram.
 * **Kevin Powell's** [Step up your front-end skills with these 5 resources](https://youtu.be/QqDH5sYzDS8) (2021) is about breaking away from tutorials and building things. It covers:
   * [Frontend Mentor](https://www.frontendmentor.io/): finished designs, so you can skip the design step, sorted from newbie to guru, with solutions you share through GitHub for feedback. He stresses the free challenges are plenty to start with.
   * [Style Stage](https://stylestage.dev/), by Stephanie Eckles: restyle the same HTML page using only your own CSS, like the classic CSS Zen Garden. Submissions go in as a GitHub pull request and must meet accessibility guidelines, which is good practice for real team work.
@@ -666,11 +661,9 @@ Projects are steps 2 and 4 of the five steps, and they're what a portfolio is ma
   * [Frontend Practice](https://www.frontendpractice.com/), by Kyle Shook: recreate pages from real companies' websites. Copying a real site exactly, like an art student copying a painting, shows you every breakpoint and interaction, and you can inspect the original afterwards to compare.
   * [First Timers Only](https://www.firsttimersonly.com/): how to find and make your first open-source contribution, which you can then list in your portfolio.
 
-  All of them still load in November 2026.
-
 **More practice sites**, including [devChallenges](https://devchallenges.io/), which has responsive web, JavaScript, front-end and full-stack paths, are covered in [Coding Practice and Interview Prep](https://github.com/ImmuneMoon/Coding-Practice-and-Interview-Prep#2-practice-and-challenge-sites-compared), alongside Frontend Mentor and CSS Battle. For what makes a project worth showing an employer, see [Projects That Show Real Skill](https://github.com/ImmuneMoon/Web-Developer-Careers-Portfolio-and-Freelancing#2-projects-that-show-real-skill) in the careers guide. For contributing to open source, see [Open Source and Developer Communities](https://github.com/ImmuneMoon/Open-Source-and-Developer-Communities).
 
-### Two more videos from the notes
+### Two more videos
 * FryingPanLIVE's [How To Get Started in Web Development](https://www.youtube.com/watch?v=7_5XcVsP0D8) (2021): a casual clip from a live stream, sketching a learning order on a notepad. First, get a high-level idea of how the web works; then HTML, CSS and JavaScript (and TypeScript); then a framework such as Bootstrap, React or Angular; then a back end, starting with a simple REST API for a to-do list, in any of Node.js, PHP, Java with Spring, C# with ASP.NET, or Python with Django, Flask or FastAPI. After that: deploying, testing (unit, integration and end-to-end), Docker and CI/CD, and architecture and design ideas such as monoliths, microservices, dependency injection and composition. One part is out of date: it suggests deploying on Heroku's free plan, which Heroku ended on November 28, 2022. See the [back-end guide's deployment section](https://github.com/ImmuneMoon/Learn-Back-End-Web-Development#13-deployment-basics) for current options.
 * Coding with Lewis's short [Software I use as a programmer](https://youtube.com/shorts/TBXZNx4S8vk) (2022): Visual Studio Code as a light, extensible editor; the Warp terminal; Notion, for a kanban board of each project's tasks; and GitHub, so no code is ever lost. Treat it as ideas, not a required list. Code editors and other essential tools are covered in [Start Here's beginner's toolkit](https://github.com/ImmuneMoon/Learn-Web-Development-Start-Here#6-your-beginners-toolkit).
 
@@ -697,8 +690,6 @@ Projects are steps 2 and 4 of the five steps, and they're what a portfolio is ma
 ---
 
 ## 18. Sources
-
-Checked against these pages in November 2026.
 
 **Learning resources**
 - [MDN: Learn web development](https://developer.mozilla.org/en-US/docs/Learn_web_development)
@@ -758,7 +749,7 @@ Checked against these pages in November 2026.
 - [Icônes on GitHub](https://github.com/antfu-collective/icones), [Heroicons](https://heroicons.com/)
 - [Figma pricing](https://www.figma.com/pricing/), [UX Tools: Design Standard award](https://www.uxtools.co/survey/design-tools-awards/design-standard)
 
-**Videos and threads from the original notes** (all still available, and each video's content checked, in November 2026)
+**Videos and threads**
 - ForrestKnight, [Everything You NEED to Know About WEB APP Architecture](https://youtu.be/sDlCSIDwpDs)
 - Academind, [Why React.js is taking a new direction](https://www.youtube.com/watch?v=1LkOa7Ky2ak)
 - Steve (Builder.io), [Are you optimally loading your images?](https://youtu.be/-zzmfjIiC3M)
@@ -767,7 +758,7 @@ Checked against these pages in November 2026.
 - Coder Coder, [Free website project ideas for your portfolio](https://www.youtube.com/watch?v=YO8irkHwZ84)
 - FryingPanLIVE, [How To Get Started in Web Development](https://www.youtube.com/watch?v=7_5XcVsP0D8)
 - Coding with Lewis, [Software I use as a programmer](https://youtube.com/shorts/TBXZNx4S8vk)
-- Pratham, [18 threads covering CSS, JavaScript, and React](https://x.com/Prathkum/status/1575538923060723713) (X, may need a login), or the [Thread Reader App copy](https://threadreaderapp.com/thread/1575538923060723713)
+- Pratham, [18 threads covering CSS, JavaScript, and React](https://x.com/Prathkum/status/1575538923060723713) (X), or the [Thread Reader App copy](https://threadreaderapp.com/thread/1575538923060723713)
 
 <!-- guide:end -->
 
