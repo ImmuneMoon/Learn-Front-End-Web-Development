@@ -3,7 +3,6 @@
 ![Core: HTML, CSS, JavaScript](https://img.shields.io/badge/Core-HTML%20%7C%20CSS%20%7C%20JavaScript-E34F26?logo=html5&logoColor=white)
 ![Frameworks: React, Next.js, Vue, Angular](https://img.shields.io/badge/Frameworks-React%20%7C%20Next.js%20%7C%20Vue%20%7C%20Angular-61DAFB?logo=react&logoColor=black)
 ![TypeScript 7](https://img.shields.io/badge/TypeScript-7.0-3178C6?logo=typescript&logoColor=white)
-![Checked against official docs, November 2026](https://img.shields.io/badge/Checked-Nov%202026-2ea44f)
 [![Last updated](https://img.shields.io/github/last-commit/ImmuneMoon/Learn-Front-End-Web-Development?label=updated)](https://github.com/ImmuneMoon/Learn-Front-End-Web-Development/commits/main)
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey)](LICENSE)
 
