@@ -226,6 +226,12 @@ That gives you classes like `bg-brand` and `font-display`. To move an existing v
 npx @tailwindcss/upgrade
 ```
 
+Run it in PowerShell opened in your project's folder: in File Explorer, open the folder that holds `package.json`, click in the address bar at the top, type `powershell`, and press **Enter**. `npx` downloads a package's tool for this one run and starts it; `@tailwindcss/upgrade` is Tailwind's upgrade tool.
+- **The first question:** npx asks `Need to install the following packages:`, names the package, then `Ok to proceed? (y)`. Type `y` and press **Enter** to download and run it; anything else cancels.
+- **Went well:** it lists the files it changes and finishes back at the prompt (unsure of the exact wording). Review the changes in your editor or with Git before you keep them.
+- **If you see** a message that the Git directory isn't clean: you have unsaved changes in Git. Commit or stash them first, as the step above says, then run it again.
+- **The window:** it can be closed once you're back at the prompt.
+
 ---
 
 ## 6. JavaScript
@@ -269,15 +275,25 @@ npx @tailwindcss/upgrade
 
 **When to learn it:** When you start your first project with npm packages, TypeScript or a framework. Vite has templates for plain JavaScript (`vanilla`), TypeScript (`vanilla-ts`), React (`react`, `react-ts`), Vue (`vue`, `vue-ts`), Svelte and more.
 
+Open PowerShell first: press the **Windows key**, type `powershell`, and press **Enter**. It opens in your user folder, so the project is made there. To make it somewhere else, open that folder in File Explorer, click in the address bar at the top, type `powershell`, and press **Enter** instead. Use the same window for every step below.
+
 1. Check that Node.js and npm are installed:
    ```powershell
    node --version
    npm --version
    ```
+   Each prints the installed version number.
+   - **Went well:** `node --version` prints a version starting with `v`, such as `v26` and more digits; `npm --version` prints a number such as `11` and more digits.
+   - **If you see** "The term 'node' is not recognized" (or `npm`): Node.js isn't installed, or this window opened before it was. Install it (see the guides above), close PowerShell, open a new window, and try again.
+   - **If you see** "npm.ps1 cannot be loaded because running scripts is disabled": see [Section 7 of the Python and Node Tool Environments guide](https://github.com/ImmuneMoon/Python-and-Node-Tool-Environments#7-activate-a-venv-and-the-powershell-script-error) for PowerShell's script setting.
 2. Create a project. This one uses plain TypeScript, with no framework:
    ```powershell
    npm create vite@latest my-site -- --template vanilla-ts
    ```
+   `npm create vite@latest` downloads and runs Vite's project creator. `my-site` is the new project's folder name, and everything after the lone `--` is passed to the creator: `--template vanilla-ts` picks the plain TypeScript template, so it doesn't ask you to choose one.
+   - **The questions:** npm may first ask `Need to install the following packages:`, then `Ok to proceed? (y)`. Type `y` and press **Enter**. The creator may then ask whether to install and start the project now (unsure of the exact wording and of any other questions in your version). Yes means it runs step 3 for you; no means you run step 3 yourself.
+   - **Went well:** it says it's scaffolding the project in your `my-site` folder, then `Done. Now run:` with the step 3 commands listed (unsure of the exact wording).
+   - **The window:** keep it open for step 3.
 3. Install its packages and start the development server:
    ```powershell
    cd my-site
@@ -285,8 +301,18 @@ npx @tailwindcss/upgrade
    npm run dev
    ```
    If the create step offered to install and start the project for you and you said yes, it's already running.
+
+   `cd my-site` moves into the new project's folder. `npm install` downloads the packages listed in its `package.json` into a `node_modules` folder. `npm run dev` runs the project's `dev` script, which starts Vite's development server.
+   - **Went well:** `npm install` ends with `added` and a number of packages, then `found 0 vulnerabilities`. `npm run dev` prints `VITE` with its version and `ready in` a few hundred milliseconds, then a `Local:` line with an address such as `http://localhost:5173/`.
+   - **If you see** `Cannot find path` after `cd my-site`: step 2 didn't make the folder here. Check which folder the prompt shows, and run step 2 again.
+   - **If you see** `Missing script: "dev"`: you're not in the project's folder. Run `cd my-site` first.
+   - **The window:** keep it open while you work. Closing it stops the server.
 4. Open the local address it prints in your browser. Edit a file and save it, and the page updates.
+
+   Copy the `Local:` address from PowerShell (select it and press **Enter**, or hold **Ctrl** and click it), open your web browser, click in the address bar, paste it, and press **Enter**.
 5. When you're done, press `Ctrl` + `C` in the terminal to stop the server.
+
+   PowerShell may ask `Terminate batch job (Y/N)?`: type `Y` and press **Enter**. Once you're back at the prompt, the window can be closed. Next time, open PowerShell, `cd` into `my-site`, and run `npm run dev` again.
 
 On macOS and Linux, the commands are the same in Terminal.
 
@@ -347,6 +373,13 @@ Browsers don't run TypeScript directly. Your tools (Vite, Next.js, Angular) turn
   npm run dev
   ```
   Then open `http://localhost:3000`.
+
+  Run these in PowerShell, opened the same way as for Vite in Section 7. `npx create-next-app@latest` downloads and runs Next.js's project creator; `my-app` is the new folder's name, and `--yes` takes the recommended defaults instead of asking each setup question. `cd my-app` moves into it, and `npm run dev` starts the development server.
+  - **The first question:** npx may ask `Need to install the following packages:`, then `Ok to proceed? (y)`. Type `y` and press **Enter**.
+  - **Went well:** the creator ends with a line starting `Success! Created my-app`. `npm run dev` prints a `Local:` line with `http://localhost:3000`, then `Ready in` and a time, such as `✓ Ready in 2.2s`. Open your web browser, type `localhost:3000` in the address bar, and press **Enter** to see the starter page.
+  - **If you see** a message that the Node.js version is too old: install a current LTS release (Section 7) and try again.
+  - **If you see** that port 3000 is in use: Next.js picks another port and prints it on the `Local:` line. Use that address instead.
+  - **The window:** keep it open while you work; closing it, or pressing **Ctrl+C**, stops the server.
 * The **App Router** is how Next.js uses React Server Components. Section 11 explains them.
 * **A real project:** [Building Firebase Apps in Google Antigravity IDE](https://github.com/ImmuneMoon/Building-Firebase-Apps-in-Google-Antigravity-IDE) builds and deploys an actual Next.js app with Firebase.
 
@@ -477,7 +510,7 @@ The Next.js docs suggest:
 No. React frameworks still support single-page apps and static sites, and a React app built with Vite runs entirely in the browser. Server Components are a tool for loading data and shipping less JavaScript, not a requirement.
 
 ### A security lesson
-On December 3, 2025, React disclosed **CVE-2025-55182**, a critical flaw (rated 10.0) in React Server Components that let an attacker run code on the server. Patched versions of React, Next.js and other frameworks were released, followed by fixes for further, less severe issues that month. Apps whose React code doesn't use a server weren't affected. Next.js now publishes regular scheduled security releases. The lesson for learners: **when your framework announces a security release, update.** Running `npx next upgrade` updates a Next.js project.
+On December 3, 2025, React disclosed **CVE-2025-55182**, a critical flaw (rated 10.0) in React Server Components that let an attacker run code on the server. Patched versions of React, Next.js and other frameworks were released, followed by fixes for further, less severe issues that month. Apps whose React code doesn't use a server weren't affected. Next.js now publishes regular scheduled security releases. The lesson for learners: **when your framework announces a security release, update.** Running `npx next upgrade` updates a Next.js project. Run it in PowerShell opened in the project's folder (the one holding `package.json`), with the development server stopped. It updates Next.js and its React packages to the latest release and installs them (unsure of exactly what it prints or asks). When it's back at the prompt, run `npm run dev` and check the site still works; the window can then be closed.
 
 ---
 
@@ -504,7 +537,7 @@ From MDN's [HTML: A good basis for accessibility](https://developer.mozilla.org/
 
 ### Test it yourself
 * **Unplug your mouse** and use the page with `Tab`, `Shift` + `Tab`, `Enter` and `Space`. Can you reach and see everything?
-* Run **Lighthouse** in Chrome DevTools for an automated accessibility check. Automated tools catch only some problems, so keep testing by hand.
+* Run **Lighthouse** in Chrome DevTools for an automated accessibility check. Open your page in Chrome, press `F12`, and click the **Lighthouse** tab along the top of DevTools (if you can't see it, click **>>** for more tabs). Then click **Analyze page load** (unsure of the label in your Chrome version) and wait for the report to appear in that panel. Automated tools catch only some problems, so keep testing by hand.
 
 **Where to learn it:** [MDN: Accessibility](https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Accessibility), [web.dev: Learn Accessibility](https://web.dev/learn/accessibility), and the W3C's [Introduction to Web Accessibility](https://www.w3.org/WAI/fundamentals/accessibility-intro/).
 
@@ -605,7 +638,13 @@ Two things have changed since. The video measures responsiveness with **First In
 npx unlighthouse --site example.com
 ```
 
-Only run it against sites you own or have permission to test. For a structured course, take [web.dev: Learn Performance](https://web.dev/learn/performance). For what the server, the database and caching can add, see [Web Performance Across the Stack](https://github.com/ImmuneMoon/Full-Stack-Web-Development-and-Stacks#9-web-performance-across-the-stack) in the full-stack guide.
+Only run it against sites you own or have permission to test.
+
+Run it in PowerShell (press the **Windows key**, type `powershell`, press **Enter**), with your own site's address in place of `example.com`. `npx unlighthouse` downloads and starts the tool, and `--site` tells it which site to scan.
+- **The first question:** npx may ask `Need to install the following packages:`, then `Ok to proceed? (y)`. Type `y` and press **Enter**.
+- **Went well:** it starts scanning page by page and shows the results in a report in your web browser (unsure of the exact output and of how the report opens).
+- **If you see** a message about the Node.js version: it needs Node.js 22.18 or newer, as above. Update Node.js and try again.
+- **The window:** keep it open while the scan and report are in use. Press **Ctrl+C** to stop it; then the window can be closed. For a structured course, take [web.dev: Learn Performance](https://web.dev/learn/performance). For what the server, the database and caching can add, see [Web Performance Across the Stack](https://github.com/ImmuneMoon/Full-Stack-Web-Development-and-Stacks#9-web-performance-across-the-stack) in the full-stack guide.
 
 ---
 
